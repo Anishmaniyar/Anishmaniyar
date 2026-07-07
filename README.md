@@ -1,4 +1,4 @@
-# Hi 👋, I'm Anish Maniyar
+# Hi, I'm Anish Maniyar
 
 ### I enjoy turning random ideas into real products with code. Currently obsessed with backend engineering, AI, and building things people actually use.
 
